@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>huzaifah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+    <h1>Era92 Elvate</h1>
+    <p>students Registration</p>
+    <form action="register.php" method="post">
+        <label for="fname">First name:</label>
+        <input type="text" id="fname" name="fname" required><br><br>
+        <label for="lname">Last name:</label>
+        <input type="text" id="lname" name="lname" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required><br><br>
+        <label for="contact number">Contact Number:</label>
+        <input type="tel" id="contact_number" name="contact_number" required><br><br>
+        <label for="course">Course:</label>
+        <select name="course" id="course" required>
+            <option value="">Select a course</option>
+            <option value="website development">website development</option>
+            <option value="graphics design">graphics design</option>
+            <option value="cyber security">cyber security</option>
+        </select><br><br>
+        <input type="submit" value="Register">
+    </form>
+    </div>
+</body>
+</html>
